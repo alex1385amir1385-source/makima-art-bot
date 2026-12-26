@@ -5,7 +5,7 @@ import time
 import requests
 
 TOKEN = os.environ["BOT_TOKEN"]
-ADMIN_ID = 5566048988
+ADMIN_ID = int(os.environ["ADMIN_ID"])
 CHANNEL_ID = "@MakimaPetClub"
 
 API_URL = "https://danbooru.donmai.us/posts.json"
